@@ -1,0 +1,12 @@
+Use of Git
+
+Git is used for version control in software development. It helps developers track changes in their code and maintain multiple versions of a project.
+
+Main Uses of Git:
+- Tracking code changes over time
+- Reverting to previous versions if needed
+- Working on different features using branches
+- Collaborating with multiple developers
+- Maintaining a complete history of a project
+
+Git is widely used in real-world software development because it improves teamwork, reduces errors, and keeps code organized.

@@ -1,0 +1,16 @@
+s = input("Enter string: ")
+
+result = ""
+
+for char in s:
+    found = False
+
+    for r in result:
+        if char == r:
+            found = True
+            break
+
+    if not found:
+        result += char
+
+print("After removing duplicates:", result)
